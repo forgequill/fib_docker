@@ -1,6 +1,6 @@
 # fib_docker
 
-Docker image build repository for development and air-gapped deployment workflows.
+Docker image build recipes and deployment guidance.
 
 Repository:
 
